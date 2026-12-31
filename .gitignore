@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+.DS_Store
+.env*
+
+# materiale di riferimento di terzi: resta solo in locale
+/*.mp4
+/photo_*.jpg

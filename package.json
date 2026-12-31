@@ -1,0 +1,13 @@
+{
+  "name": "rubik-graph-demo",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "node --test \"test/*.test.ts\""
+  },
+  "dependencies": { "astro": "^7.5.3" }
+}

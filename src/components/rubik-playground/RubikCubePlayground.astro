@@ -1,0 +1,17 @@
+---
+import type { Locale } from "./i18n.ts";
+
+interface Props {
+  locale?: Locale;
+  /** Accessible name; defaults to a translated one. */
+  label?: string;
+}
+
+const { locale = "it", label } = Astro.props;
+---
+
+<rubik-cube-playground locale={locale} aria-label={label}></rubik-cube-playground>
+
+<script>
+  import "./rubik-cube-playground.ts";
+</script>

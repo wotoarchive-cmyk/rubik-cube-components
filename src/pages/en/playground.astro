@@ -1,0 +1,17 @@
+---
+import { ClientRouter } from "astro:transitions";
+import RubikCubePlayground from "../../components/rubik-playground/RubikCubePlayground.astro";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Interactive Rubik's Cube</title>
+    <ClientRouter />
+  </head>
+  <body>
+    <p><a href="/it/playground/">Italiano</a></p>
+    <RubikCubePlayground locale="en" />
+  </body>
+</html>
